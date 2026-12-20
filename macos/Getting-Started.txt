@@ -1,0 +1,24 @@
+Rune Portal
+macOS 14 or later
+
+Move Rune Portal.app to Applications before granting permissions. Open it and
+look for the two rings in the menu bar. Choose Set Up Rune Portal to return
+to the setup window at any time.
+
+Start with Practice Without Permissions to drag the picture through either
+ring. For real windows, enable Window Control for the apps you want to move.
+Enable Split Preview to see the window on both sides. If macOS asks, choose
+Quit & Reopen. Choose Try Finder Split for a five-second demonstration.
+
+Choose Place Portals or press Control + Shift + P. Left-click for blue and
+right-click for orange. Escape leaves placement mode. Drag a ring to move it.
+Span Two Displays puts a ring on each of the first two screens.
+
+Drag a Finder title bar horizontally through a ring. Keep holding to come
+back through the other side. Turn off Continuous Traversal for transfers
+that wait until you release. To stop, choose Quit Rune Portal from the rings.
+
+While a window moves, Rune Portal uses temporary images of the relevant
+displays and a live stream of that window. It does not record audio or save
+the images. You can revoke permissions in System Settings under Privacy &
+Security.

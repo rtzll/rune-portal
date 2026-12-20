@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sky" x2="0.35" y2="1">
+      <stop stop-color="#323753"/><stop offset="1" stop-color="#090918"/>
+    </linearGradient>
+    <filter id="glow" x="-150%" y="-70%" width="400%" height="240%">
+      <feGaussianBlur stdDeviation="32"/>
+    </filter>
+    <g id="pair" fill="none">
+      <ellipse cx="329" cy="512" rx="98" ry="279" stroke="#009dff" transform="rotate(12 329 512)"/>
+      <ellipse cx="695" cy="512" rx="98" ry="279" stroke="#ff6200" transform="rotate(12 695 512)"/>
+    </g>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="195" fill="url(#sky)" stroke="#404159" stroke-width="5"/>
+  <use href="#pair" stroke-width="79" filter="url(#glow)"/>
+  <use href="#pair" stroke-width="48"/>
+  <g fill="#0c1024" stroke-width="22">
+    <ellipse cx="329" cy="512" rx="98" ry="279" stroke="#b8faff" transform="rotate(12 329 512)"/>
+    <ellipse cx="695" cy="512" rx="98" ry="279" stroke="#fff1bc" transform="rotate(12 695 512)"/>
+  </g>
+</svg>

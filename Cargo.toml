@@ -1,0 +1,36 @@
+[package]
+name = "rune-portal"
+version = "0.1.0"
+license = "MIT"
+repository = "https://github.com/rtzll/rune-portal"
+description = "Move macOS windows between desktop portals"
+edition = "2024"
+rust-version = "1.99.1"
+publish = false
+
+[dependencies]
+bytemuck = { version = "1", features = ["derive"] }
+rune = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
+
+[features]
+# Rune's headless tooling (--video, --script, --snap) in release builds: `--features record`.
+record = ["rune/tooling"]
+
+# Cargo only applies patches from the root workspace.
+[patch.crates-io]
+accesskit_atspi_common = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
+accesskit_macos = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
+accesskit_unix = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
+accesskit_windows = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
+naga = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
+parley_engine = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
+sctk-adwaita = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
+wgpu-hal = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
+winit = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
+
+[profile.dev]
+debug = 0
+
+
+[build-dependencies]
+cc = "1"
