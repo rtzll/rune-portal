@@ -10,23 +10,11 @@ publish = false
 
 [dependencies]
 bytemuck = { version = "1", features = ["derive"] }
-rune = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
+rune = { git = "https://github.com/anomalyco/rune", rev = "be20cf71678a4cc1f1707ab4b9d2d27d3c920249" }
 
 [features]
 # Rune's headless tooling (--video, --script, --snap) in release builds: `--features record`.
 record = ["rune/tooling"]
-
-# Cargo only applies patches from the root workspace.
-[patch.crates-io]
-accesskit_atspi_common = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
-accesskit_macos = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
-accesskit_unix = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
-accesskit_windows = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
-naga = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
-parley_engine = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
-sctk-adwaita = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
-wgpu-hal = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
-winit = { git = "https://github.com/anomalyco/rune", rev = "8a40d595204b5cdf53dff8306b263856ecee5237" }
 
 [profile.dev]
 debug = 0

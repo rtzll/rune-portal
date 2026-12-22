@@ -507,25 +507,19 @@ fn action(overlay: &OverlayHandle<World>, command: i32) {
 fn demo() -> World {
     World::new(Rect::new(0., 0., 1200., 700.), true, true)
 }
-fn overlay_spec(display: rune::DisplayTarget) -> rune::ConfiguredOverlay<World> {
-    OverlaySpec {
-        name: "Rune Portal",
-        size: (1200., 700.),
-        edge: ScreenEdge::Top,
-        margin: 0.,
-        align: Align::Start,
-        inset: 0.,
-        interactive: true,
-        view: ui::view,
-    }
-    .options(OverlayOptions {
-        display,
-        placement: Some(OverlayPlacement::FullScreen),
-        input: OverlayInput::Regions,
-        ..Default::default()
-    })
-    .compositor(render::Scene::default())
-    .poll(World::poll)
+fn overlay_spec(display: rune::DisplayTarget) -> OverlaySpec<World> {
+    OverlaySpec::new("Rune Portal", (1200., 700.), ui::view)
+        .edge(ScreenEdge::Top)
+        .align(Align::Start)
+        .interactive(true)
+        .options(OverlayOptions {
+            display,
+            placement: Some(OverlayPlacement::FullScreen),
+            input: OverlayInput::Regions,
+            ..Default::default()
+        })
+        .compositor(render::Scene::default())
+        .poll(World::poll)
 }
 fn main() {
     if rune::is_headless() {
