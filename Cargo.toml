@@ -10,7 +10,7 @@ publish = false
 
 [dependencies]
 bytemuck = { version = "1", features = ["derive"] }
-rune = { git = "https://github.com/anomalyco/rune", rev = "14a50e516de01e6f0f5dc48a7d6e145e65578919" }
+rune = { git = "https://github.com/anomalyco/rune", rev = "080b6271e3f0d3e15b2d7c0a718265217a6a8084" }
 
 [features]
 # Rune's headless tooling (--video, --script, --snap) in release builds: `--features record`.
